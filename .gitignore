@@ -1,0 +1,27 @@
+@'
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Env
+.env.local
+.env
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lockfiles (choose one)
+pnpm-lock.yaml
+package-lock.json
+
+# Others
+coverage/
+'@ > .gitignore
